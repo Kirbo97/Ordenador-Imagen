@@ -315,8 +315,6 @@ h2 {
     font-size:12px;
 }
 
-footer { margin-top:25px; }
-
 @media(max-width:600px) { 
     body { padding:20px 12px 20px; }
 

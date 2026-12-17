@@ -117,7 +117,7 @@ async function createZip() {
     }
     const blob=await zip.generateAsync({type:'blob',compression:'STORE'});
     const url=URL.createObjectURL(blob); const link=document.createElement('a');
-    link.href=url; link.download='imagenes_ordenadas.zip'; document.body.appendChild(link); link.click(); link.remove();
+    link.href=url; link.download='imágenes_ordenadas.zip'; document.body.appendChild(link); link.click(); link.remove();
     setTimeout(()=>URL.revokeObjectURL(url),30000);
     setStatus('¡ZIP creado! Extrae su contenido para aplicar las fechas a los archivos.');
   } catch(error) {setStatus(error.message || 'Ocurrió un error al crear el ZIP.');}

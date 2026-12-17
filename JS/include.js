@@ -10,7 +10,7 @@ async function loadHTML(id, file) {
     document.getElementById(id).innerHTML = data;
 }
 
-async function cargarAnimacion() {
+async function CargarAnimación() {
     return new Promise(function (resolve) {
         const imagen = new Image();
         imagen.src = "/Ordenador-Imagen/IMG/Carga.png";
@@ -30,16 +30,16 @@ async function cargarAnimacion() {
 async function cargarPagina() {
     document.body.style.overflow = "hidden";
 
-    await loadHTML("loading","/Guia-de-SOS-FOMT/Estructura/carga.html");
+    await loadHTML("loading","/Ordenador-Imagen/Estructura/carga.html");
 
-    await cargarAnimacion();
+    await CargarAnimación();
 
-    await Promise.all([ loadHTML("footer","/Convertidor-XML-a-Excel/Estructura/footer.html") ]);
+    await Promise.all([ loadHTML("footer","/Ordenador-Imagen/Estructura/footer.html") ]);
 
-    const imagenes = document.images;
+    const imágenes = document.images;
 
     await Promise.all(
-        Array.from(imagenes).map(function (imagen) {
+        Array.from(imágenes).map(function (imagen) {
 
             if (imagen.complete) { return Promise.resolve(); }
 
